@@ -26,12 +26,6 @@ Update the relevant file in `content/`. Change styling or reorder sections in
 `content/research-experience.tex`, and the preprints in
 `content/manuscript.tex`.
 
-To sync the CV after a new publication, run `/update-cv` in OpenCode. The
-command in [`.opencode/commands/update-cv.md`](.opencode/commands/update-cv.md)
-fetches [arthurdanjou.fr](https://arthurdanjou.fr), its research and
-publications pages, applies the differences, keeps links on short links, and
-rebuilds the checked-in PDF.
-
 ## Build
 
 Requires a LaTeX distribution with pdfLaTeX and latexmk, such as TeX Live or
