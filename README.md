@@ -23,8 +23,14 @@ LaTeX. The PDF is built with GitHub Actions and published on Cloudflare Pages.
 
 Update the relevant file in `content/`. Change styling or reorder sections in
 `cv.tex`. Keep the PhD and internship entries current in
-`content/research-experience.tex`, and the manuscript entry in
+`content/research-experience.tex`, and the preprints in
 `content/manuscript.tex`.
+
+To sync the CV after a new publication, run `/update-cv` in OpenCode. The
+command in [`.opencode/commands/update-cv.md`](.opencode/commands/update-cv.md)
+fetches [arthurdanjou.fr](https://arthurdanjou.fr), its research and
+publications pages, applies the differences, keeps links on short links, and
+rebuilds the checked-in PDF.
 
 ## Build
 
